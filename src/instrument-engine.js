@@ -1,0 +1,1 @@
+export function instrument(ctx, freq, t, d, output){const osc=ctx.createOscillator(),g=ctx.createGain();osc.type='triangle';osc.frequency.value=freq;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.18,t+d*.15);g.gain.exponentialRampToValueAtTime(.0001,t+d);osc.connect(g).connect(output);osc.start(t);osc.stop(t+d);return [osc];}

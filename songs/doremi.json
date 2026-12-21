@@ -1,0 +1,67 @@
+{
+  "title": "ドレミファソラシド",
+  "bpm": 100,
+  "tracks": [
+    {
+      "instrument": "vocal",
+      "notes": [
+        {
+          "note": 60,
+          "beat": 0,
+          "length": 1,
+          "lyric": "ド",
+          "vowel": "o"
+        },
+        {
+          "note": 62,
+          "beat": 1,
+          "length": 1,
+          "lyric": "レ",
+          "vowel": "e"
+        },
+        {
+          "note": 64,
+          "beat": 2,
+          "length": 1,
+          "lyric": "ミ",
+          "vowel": "i"
+        },
+        {
+          "note": 65,
+          "beat": 3,
+          "length": 1,
+          "lyric": "ファ",
+          "vowel": "a"
+        },
+        {
+          "note": 67,
+          "beat": 4,
+          "length": 1,
+          "lyric": "ソ",
+          "vowel": "o"
+        },
+        {
+          "note": 69,
+          "beat": 5,
+          "length": 1,
+          "lyric": "ラ",
+          "vowel": "a"
+        },
+        {
+          "note": 71,
+          "beat": 6,
+          "length": 1,
+          "lyric": "シ",
+          "vowel": "i"
+        },
+        {
+          "note": 72,
+          "beat": 7,
+          "length": 3,
+          "lyric": "ド",
+          "vowel": "o"
+        }
+      ]
+    }
+  ]
+}

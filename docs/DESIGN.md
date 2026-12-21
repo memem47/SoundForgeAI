@@ -1,0 +1,2 @@
+# 設計
+main.js はUI、project-manager.js はJSON検証、sequencer.js は拍と再生制御、audio-engine.js はAudioContextとミックス、instrument-engine.js と vocal-engine.js は発音、piano-roll.js は表示を担当する。v0.1 は単一モノフォニックトラック。歌唱は倍音をフォルマントフィルタで整形する。子音・音素遷移は未実装。次版で複数トラックへ拡張する。
