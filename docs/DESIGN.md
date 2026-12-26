@@ -1,2 +1,2 @@
-# 設計
-main.js はUI、project-manager.js はJSON検証、sequencer.js は拍と再生制御、audio-engine.js はAudioContextとミックス、instrument-engine.js と vocal-engine.js は発音、piano-roll.js は表示を担当する。v0.1 は単一モノフォニックトラック。歌唱は倍音をフォルマントフィルタで整形する。子音・音素遷移は未実装。次版で複数トラックへ拡張する。
+# 設計 v0.2
+楽曲JSONから複数トラックを取得し、共通AudioContext時刻に全音符を予約する。トラックGainNodeでミキサーを実装し、マスターコンプレッサーに接続する。Sequencerは最終音符の終了拍を算出し、再生位置・ループを管理する。楽器はオシレータ、打楽器はノイズとピッチ下降音、歌声は従来の母音合成。表示は選択トラックのみ。短い曲向けに全音符を事前予約する方式で、長尺・大量音符では負荷の検証が必要。

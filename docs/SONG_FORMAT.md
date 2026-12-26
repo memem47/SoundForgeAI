@@ -1,2 +1,2 @@
-# Song JSON v0.1
-タイトル title、bpm (50〜180)、tracks (1件)、instrument、notes を指定。音符は note (MIDI番号36〜84、C4=60)、beat (0起点)、length (拍、最小0.125)、lyric (表示文字)、vowel (a/i/u/e/o)。音符は時系列順・重複不可、最大256音符・256拍。v0.1では再生ボタンで楽器/歌唱を選択し instrument は将来用。例: songs/doremi.json。
+# Song JSON v0.2
+ title, bpm (50〜180), tracks (1〜16)。track: instrument (piano/bass/drums/strings/synth/vocal), name (任意), volume (0〜1、任意), notes。note: note (MIDI番号24〜96), beat (0起点), length (拍、最小0.0625), velocity (0より大〜1、任意、楽器用)。vocalには lyric と vowel (a/i/u/e/o) 必須。重複音符可。最大256拍、2048音符/トラック、4096音符/曲。drums: 36=キック、38=スネア、その他=ハイハット。v0.1のドレミJSONも読込可能。例: songs/iron-horizon.json。
