@@ -1,0 +1,2525 @@
+{
+  "title": "明日への翼 — Wings of Tomorrow",
+  "bpm": 96,
+  "language": "ja",
+  "lyrics": [
+    "夜の向こうへ",
+    "光を探す",
+    "傷ついた翼",
+    "もう一度開く",
+    "君と見た空を",
+    "忘れはしない",
+    "明日への道を",
+    "今 歩き出す"
+  ],
+  "tracks": [
+    {
+      "instrument": "piano",
+      "name": "ピアノ",
+      "volume": 0.65,
+      "notes": [
+        {
+          "note": 60,
+          "beat": 0,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 64,
+          "beat": 0.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 67,
+          "beat": 1,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 64,
+          "beat": 1.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 2,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 64,
+          "beat": 2.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 67,
+          "beat": 3,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 64,
+          "beat": 3.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 55,
+          "beat": 4,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 59,
+          "beat": 4.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 62,
+          "beat": 5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 59,
+          "beat": 5.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 55,
+          "beat": 6,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 59,
+          "beat": 6.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 62,
+          "beat": 7,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 59,
+          "beat": 7.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 8,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 8.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 64,
+          "beat": 9,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 9.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 10,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 10.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 64,
+          "beat": 11,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 11.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 53,
+          "beat": 12,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 12.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 13,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 13.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 53,
+          "beat": 14,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 14.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 15,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 15.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 16,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 64,
+          "beat": 16.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 67,
+          "beat": 17,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 64,
+          "beat": 17.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 18,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 64,
+          "beat": 18.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 67,
+          "beat": 19,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 64,
+          "beat": 19.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 55,
+          "beat": 20,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 59,
+          "beat": 20.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 62,
+          "beat": 21,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 59,
+          "beat": 21.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 55,
+          "beat": 22,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 59,
+          "beat": 22.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 62,
+          "beat": 23,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 59,
+          "beat": 23.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 53,
+          "beat": 24,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 24.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 25,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 25.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 53,
+          "beat": 26,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 26.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 27,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 27.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 55,
+          "beat": 28,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 59,
+          "beat": 28.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 62,
+          "beat": 29,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 59,
+          "beat": 29.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 55,
+          "beat": 30,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 59,
+          "beat": 30.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 62,
+          "beat": 31,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 59,
+          "beat": 31.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 32,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 32.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 64,
+          "beat": 33,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 33.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 34,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 34.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 64,
+          "beat": 35,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 35.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 53,
+          "beat": 36,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 36.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 37,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 37.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 53,
+          "beat": 38,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 38.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 39,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 39.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 40,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 64,
+          "beat": 40.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 67,
+          "beat": 41,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 64,
+          "beat": 41.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 60,
+          "beat": 42,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 64,
+          "beat": 42.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 67,
+          "beat": 43,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 64,
+          "beat": 43.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 55,
+          "beat": 44,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 59,
+          "beat": 44.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 62,
+          "beat": 45,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 59,
+          "beat": 45.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 55,
+          "beat": 46,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 59,
+          "beat": 46.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 62,
+          "beat": 47,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 59,
+          "beat": 47.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 53,
+          "beat": 48,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 57,
+          "beat": 48.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 60,
+          "beat": 49,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 57,
+          "beat": 49.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 53,
+          "beat": 50,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 57,
+          "beat": 50.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 60,
+          "beat": 51,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 57,
+          "beat": 51.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 55,
+          "beat": 52,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 59,
+          "beat": 52.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 62,
+          "beat": 53,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 59,
+          "beat": 53.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 55,
+          "beat": 54,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 59,
+          "beat": 54.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 62,
+          "beat": 55,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 59,
+          "beat": 55.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 60,
+          "beat": 56,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 64,
+          "beat": 56.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 67,
+          "beat": 57,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 64,
+          "beat": 57.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 60,
+          "beat": 58,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 64,
+          "beat": 58.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 67,
+          "beat": 59,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 64,
+          "beat": 59.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 60,
+          "beat": 60,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 64,
+          "beat": 60.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 67,
+          "beat": 61,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 64,
+          "beat": 61.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 60,
+          "beat": 62,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 64,
+          "beat": 62.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 67,
+          "beat": 63,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 64,
+          "beat": 63.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 60,
+          "beat": 64,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 64,
+          "beat": 64.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 67,
+          "beat": 65,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 64,
+          "beat": 65.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 60,
+          "beat": 66,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 64,
+          "beat": 66.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 67,
+          "beat": 67,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 64,
+          "beat": 67.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 55,
+          "beat": 68,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 59,
+          "beat": 68.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 62,
+          "beat": 69,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 59,
+          "beat": 69.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 55,
+          "beat": 70,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 59,
+          "beat": 70.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 62,
+          "beat": 71,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 59,
+          "beat": 71.5,
+          "length": 0.44,
+          "velocity": 0.66
+        },
+        {
+          "note": 57,
+          "beat": 72,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 72.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 64,
+          "beat": 73,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 73.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 74,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 74.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 64,
+          "beat": 75,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 75.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 53,
+          "beat": 76,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 76.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 77,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 77.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 53,
+          "beat": 78,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 78.5,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 79,
+          "length": 0.44,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 79.5,
+          "length": 0.44,
+          "velocity": 0.48
+        }
+      ]
+    },
+    {
+      "instrument": "strings",
+      "name": "弦楽器",
+      "volume": 0.55,
+      "notes": [
+        {
+          "note": 60,
+          "beat": 0,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 64,
+          "beat": 0,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 67,
+          "beat": 0,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 55,
+          "beat": 4,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 59,
+          "beat": 4,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 62,
+          "beat": 4,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 8,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 8,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 64,
+          "beat": 8,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 53,
+          "beat": 12,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 12,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 12,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 16,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 64,
+          "beat": 16,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 67,
+          "beat": 16,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 55,
+          "beat": 20,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 59,
+          "beat": 20,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 62,
+          "beat": 20,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 53,
+          "beat": 24,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 24,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 24,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 55,
+          "beat": 28,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 59,
+          "beat": 28,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 62,
+          "beat": 28,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 32,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 32,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 64,
+          "beat": 32,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 53,
+          "beat": 36,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 36,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 36,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 40,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 64,
+          "beat": 40,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 67,
+          "beat": 40,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 55,
+          "beat": 44,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 59,
+          "beat": 44,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 62,
+          "beat": 44,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 53,
+          "beat": 48,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 57,
+          "beat": 48,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 60,
+          "beat": 48,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 55,
+          "beat": 52,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 59,
+          "beat": 52,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 62,
+          "beat": 52,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 60,
+          "beat": 56,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 64,
+          "beat": 56,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 67,
+          "beat": 56,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 60,
+          "beat": 60,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 64,
+          "beat": 60,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 67,
+          "beat": 60,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 60,
+          "beat": 64,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 64,
+          "beat": 64,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 67,
+          "beat": 64,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 55,
+          "beat": 68,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 59,
+          "beat": 68,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 62,
+          "beat": 68,
+          "length": 3.9,
+          "velocity": 0.7
+        },
+        {
+          "note": 57,
+          "beat": 72,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 72,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 64,
+          "beat": 72,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 53,
+          "beat": 76,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 57,
+          "beat": 76,
+          "length": 3.9,
+          "velocity": 0.48
+        },
+        {
+          "note": 60,
+          "beat": 76,
+          "length": 3.9,
+          "velocity": 0.48
+        }
+      ]
+    },
+    {
+      "instrument": "bass",
+      "name": "ベース",
+      "volume": 0.62,
+      "notes": [
+        {
+          "note": 36,
+          "beat": 0,
+          "length": 1.8,
+          "velocity": 0.7
+        },
+        {
+          "note": 43,
+          "beat": 2,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 31,
+          "beat": 4,
+          "length": 1.8,
+          "velocity": 0.7
+        },
+        {
+          "note": 38,
+          "beat": 6,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 33,
+          "beat": 8,
+          "length": 1.8,
+          "velocity": 0.7
+        },
+        {
+          "note": 40,
+          "beat": 10,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 29,
+          "beat": 12,
+          "length": 1.8,
+          "velocity": 0.7
+        },
+        {
+          "note": 36,
+          "beat": 14,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 36,
+          "beat": 16,
+          "length": 1.8,
+          "velocity": 0.7
+        },
+        {
+          "note": 43,
+          "beat": 18,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 31,
+          "beat": 20,
+          "length": 1.8,
+          "velocity": 0.7
+        },
+        {
+          "note": 38,
+          "beat": 22,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 29,
+          "beat": 24,
+          "length": 1.8,
+          "velocity": 0.7
+        },
+        {
+          "note": 36,
+          "beat": 26,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 31,
+          "beat": 28,
+          "length": 1.8,
+          "velocity": 0.7
+        },
+        {
+          "note": 38,
+          "beat": 30,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 33,
+          "beat": 32,
+          "length": 1.8,
+          "velocity": 0.7
+        },
+        {
+          "note": 40,
+          "beat": 34,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 29,
+          "beat": 36,
+          "length": 1.8,
+          "velocity": 0.7
+        },
+        {
+          "note": 36,
+          "beat": 38,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 36,
+          "beat": 40,
+          "length": 1.8,
+          "velocity": 0.7
+        },
+        {
+          "note": 43,
+          "beat": 42,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 31,
+          "beat": 44,
+          "length": 1.8,
+          "velocity": 0.7
+        },
+        {
+          "note": 38,
+          "beat": 46,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 29,
+          "beat": 48,
+          "length": 1.8,
+          "velocity": 0.7
+        },
+        {
+          "note": 36,
+          "beat": 50,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 31,
+          "beat": 52,
+          "length": 1.8,
+          "velocity": 0.7
+        },
+        {
+          "note": 38,
+          "beat": 54,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 36,
+          "beat": 56,
+          "length": 1.8,
+          "velocity": 0.7
+        },
+        {
+          "note": 43,
+          "beat": 58,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 36,
+          "beat": 60,
+          "length": 1.8,
+          "velocity": 0.7
+        },
+        {
+          "note": 43,
+          "beat": 62,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 36,
+          "beat": 64,
+          "length": 1.8,
+          "velocity": 0.7
+        },
+        {
+          "note": 43,
+          "beat": 66,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 31,
+          "beat": 68,
+          "length": 1.8,
+          "velocity": 0.7
+        },
+        {
+          "note": 38,
+          "beat": 70,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 33,
+          "beat": 72,
+          "length": 1.8,
+          "velocity": 0.7
+        },
+        {
+          "note": 40,
+          "beat": 74,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 29,
+          "beat": 76,
+          "length": 1.8,
+          "velocity": 0.7
+        },
+        {
+          "note": 36,
+          "beat": 78,
+          "length": 1.8,
+          "velocity": 0.55
+        }
+      ]
+    },
+    {
+      "instrument": "drums",
+      "name": "ドラム",
+      "volume": 0.43,
+      "notes": [
+        {
+          "note": 42,
+          "beat": 24,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 36,
+          "beat": 24,
+          "length": 0.2,
+          "velocity": 0.7
+        },
+        {
+          "note": 42,
+          "beat": 25,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 26,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 38,
+          "beat": 26,
+          "length": 0.2,
+          "velocity": 0.6
+        },
+        {
+          "note": 42,
+          "beat": 27,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 28,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 36,
+          "beat": 28,
+          "length": 0.2,
+          "velocity": 0.7
+        },
+        {
+          "note": 42,
+          "beat": 29,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 30,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 38,
+          "beat": 30,
+          "length": 0.2,
+          "velocity": 0.6
+        },
+        {
+          "note": 42,
+          "beat": 31,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 32,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 36,
+          "beat": 32,
+          "length": 0.2,
+          "velocity": 0.7
+        },
+        {
+          "note": 42,
+          "beat": 33,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 34,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 38,
+          "beat": 34,
+          "length": 0.2,
+          "velocity": 0.6
+        },
+        {
+          "note": 42,
+          "beat": 35,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 36,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 36,
+          "beat": 36,
+          "length": 0.2,
+          "velocity": 0.7
+        },
+        {
+          "note": 42,
+          "beat": 37,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 38,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 38,
+          "beat": 38,
+          "length": 0.2,
+          "velocity": 0.6
+        },
+        {
+          "note": 42,
+          "beat": 39,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 40,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 36,
+          "beat": 40,
+          "length": 0.2,
+          "velocity": 0.7
+        },
+        {
+          "note": 42,
+          "beat": 41,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 42,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 38,
+          "beat": 42,
+          "length": 0.2,
+          "velocity": 0.6
+        },
+        {
+          "note": 42,
+          "beat": 43,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 44,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 36,
+          "beat": 44,
+          "length": 0.2,
+          "velocity": 0.7
+        },
+        {
+          "note": 42,
+          "beat": 45,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 46,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 38,
+          "beat": 46,
+          "length": 0.2,
+          "velocity": 0.6
+        },
+        {
+          "note": 42,
+          "beat": 47,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 48,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 36,
+          "beat": 48,
+          "length": 0.2,
+          "velocity": 0.7
+        },
+        {
+          "note": 42,
+          "beat": 49,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 50,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 38,
+          "beat": 50,
+          "length": 0.2,
+          "velocity": 0.6
+        },
+        {
+          "note": 42,
+          "beat": 51,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 52,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 36,
+          "beat": 52,
+          "length": 0.2,
+          "velocity": 0.7
+        },
+        {
+          "note": 42,
+          "beat": 53,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 54,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 38,
+          "beat": 54,
+          "length": 0.2,
+          "velocity": 0.6
+        },
+        {
+          "note": 42,
+          "beat": 55,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 56,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 36,
+          "beat": 56,
+          "length": 0.2,
+          "velocity": 0.7
+        },
+        {
+          "note": 42,
+          "beat": 57,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 58,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 38,
+          "beat": 58,
+          "length": 0.2,
+          "velocity": 0.6
+        },
+        {
+          "note": 42,
+          "beat": 59,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 60,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 36,
+          "beat": 60,
+          "length": 0.2,
+          "velocity": 0.7
+        },
+        {
+          "note": 42,
+          "beat": 61,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 62,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 38,
+          "beat": 62,
+          "length": 0.2,
+          "velocity": 0.6
+        },
+        {
+          "note": 42,
+          "beat": 63,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 64,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 36,
+          "beat": 64,
+          "length": 0.2,
+          "velocity": 0.7
+        },
+        {
+          "note": 42,
+          "beat": 65,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 66,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 38,
+          "beat": 66,
+          "length": 0.2,
+          "velocity": 0.6
+        },
+        {
+          "note": 42,
+          "beat": 67,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 68,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 36,
+          "beat": 68,
+          "length": 0.2,
+          "velocity": 0.7
+        },
+        {
+          "note": 42,
+          "beat": 69,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 42,
+          "beat": 70,
+          "length": 0.12,
+          "velocity": 0.4
+        },
+        {
+          "note": 38,
+          "beat": 70,
+          "length": 0.2,
+          "velocity": 0.6
+        },
+        {
+          "note": 42,
+          "beat": 71,
+          "length": 0.12,
+          "velocity": 0.4
+        }
+      ]
+    },
+    {
+      "instrument": "vocal",
+      "name": "日本語リード",
+      "language": "ja",
+      "volume": 0.85,
+      "notes": [
+        {
+          "note": 64,
+          "beat": 8,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "よ",
+          "vowel": "o"
+        },
+        {
+          "note": 67,
+          "beat": 9,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "る",
+          "vowel": "u"
+        },
+        {
+          "note": 69,
+          "beat": 10,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "の",
+          "vowel": "o"
+        },
+        {
+          "note": 67,
+          "beat": 11,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "む",
+          "vowel": "u"
+        },
+        {
+          "note": 64,
+          "beat": 12,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "こ",
+          "vowel": "o"
+        },
+        {
+          "note": 62,
+          "beat": 13,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "う",
+          "vowel": "u"
+        },
+        {
+          "note": 64,
+          "beat": 14,
+          "length": 2,
+          "velocity": 0.85,
+          "lyric": "へ",
+          "vowel": "e"
+        },
+        {
+          "note": 65,
+          "beat": 16,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "ひ",
+          "vowel": "i"
+        },
+        {
+          "note": 69,
+          "beat": 17,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "か",
+          "vowel": "a"
+        },
+        {
+          "note": 72,
+          "beat": 18,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "り",
+          "vowel": "i"
+        },
+        {
+          "note": 71,
+          "beat": 19,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "を",
+          "vowel": "o"
+        },
+        {
+          "note": 69,
+          "beat": 20,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "さ",
+          "vowel": "a"
+        },
+        {
+          "note": 67,
+          "beat": 21,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "が",
+          "vowel": "a"
+        },
+        {
+          "note": 65,
+          "beat": 22,
+          "length": 2,
+          "velocity": 0.85,
+          "lyric": "す",
+          "vowel": "u"
+        },
+        {
+          "note": 67,
+          "beat": 24,
+          "length": 0.5,
+          "velocity": 0.85,
+          "lyric": "き",
+          "vowel": "i"
+        },
+        {
+          "note": 69,
+          "beat": 24.5,
+          "length": 0.5,
+          "velocity": 0.85,
+          "lyric": "ず",
+          "vowel": "u"
+        },
+        {
+          "note": 72,
+          "beat": 25,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "つ",
+          "vowel": "u"
+        },
+        {
+          "note": 74,
+          "beat": 26,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "い",
+          "vowel": "i"
+        },
+        {
+          "note": 72,
+          "beat": 27,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "た",
+          "vowel": "a"
+        },
+        {
+          "note": 69,
+          "beat": 28,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "つ",
+          "vowel": "u"
+        },
+        {
+          "note": 67,
+          "beat": 29,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "ば",
+          "vowel": "a"
+        },
+        {
+          "note": 64,
+          "beat": 30,
+          "length": 2,
+          "velocity": 0.85,
+          "lyric": "さ",
+          "vowel": "a"
+        },
+        {
+          "note": 64,
+          "beat": 32,
+          "length": 0.5,
+          "velocity": 0.85,
+          "lyric": "も",
+          "vowel": "o"
+        },
+        {
+          "note": 65,
+          "beat": 32.5,
+          "length": 0.5,
+          "velocity": 0.85,
+          "lyric": "う",
+          "vowel": "u"
+        },
+        {
+          "note": 69,
+          "beat": 33,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "い",
+          "vowel": "i"
+        },
+        {
+          "note": 71,
+          "beat": 34,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "ち",
+          "vowel": "i"
+        },
+        {
+          "note": 69,
+          "beat": 35,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "ど",
+          "vowel": "o"
+        },
+        {
+          "note": 67,
+          "beat": 36,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "ひ",
+          "vowel": "i"
+        },
+        {
+          "note": 65,
+          "beat": 37,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "ら",
+          "vowel": "a"
+        },
+        {
+          "note": 64,
+          "beat": 38,
+          "length": 2,
+          "velocity": 0.85,
+          "lyric": "く",
+          "vowel": "u"
+        },
+        {
+          "note": 72,
+          "beat": 40,
+          "length": 0.5,
+          "velocity": 0.85,
+          "lyric": "き",
+          "vowel": "i"
+        },
+        {
+          "note": 72,
+          "beat": 40.5,
+          "length": 0.5,
+          "velocity": 0.85,
+          "lyric": "み",
+          "vowel": "i"
+        },
+        {
+          "note": 74,
+          "beat": 41,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "と",
+          "vowel": "o"
+        },
+        {
+          "note": 76,
+          "beat": 42,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "み",
+          "vowel": "i"
+        },
+        {
+          "note": 76,
+          "beat": 43,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "た",
+          "vowel": "a"
+        },
+        {
+          "note": 74,
+          "beat": 44,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "そ",
+          "vowel": "o"
+        },
+        {
+          "note": 72,
+          "beat": 45,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "ら",
+          "vowel": "a"
+        },
+        {
+          "note": 69,
+          "beat": 46,
+          "length": 2,
+          "velocity": 0.85,
+          "lyric": "を",
+          "vowel": "o"
+        },
+        {
+          "note": 69,
+          "beat": 48,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "わ",
+          "vowel": "a"
+        },
+        {
+          "note": 72,
+          "beat": 49,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "す",
+          "vowel": "u"
+        },
+        {
+          "note": 74,
+          "beat": 50,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "れ",
+          "vowel": "e"
+        },
+        {
+          "note": 72,
+          "beat": 51,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "は",
+          "vowel": "a"
+        },
+        {
+          "note": 69,
+          "beat": 52,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "し",
+          "vowel": "i"
+        },
+        {
+          "note": 67,
+          "beat": 53,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "な",
+          "vowel": "a"
+        },
+        {
+          "note": 69,
+          "beat": 54,
+          "length": 2,
+          "velocity": 0.85,
+          "lyric": "い",
+          "vowel": "i"
+        },
+        {
+          "note": 72,
+          "beat": 56,
+          "length": 0.5,
+          "velocity": 0.85,
+          "lyric": "あ",
+          "vowel": "a"
+        },
+        {
+          "note": 74,
+          "beat": 56.5,
+          "length": 0.5,
+          "velocity": 0.85,
+          "lyric": "し",
+          "vowel": "i"
+        },
+        {
+          "note": 76,
+          "beat": 57,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "た",
+          "vowel": "a"
+        },
+        {
+          "note": 77,
+          "beat": 58,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "へ",
+          "vowel": "e"
+        },
+        {
+          "note": 76,
+          "beat": 59,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "の",
+          "vowel": "o"
+        },
+        {
+          "note": 74,
+          "beat": 60,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "み",
+          "vowel": "i"
+        },
+        {
+          "note": 72,
+          "beat": 61,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "ち",
+          "vowel": "i"
+        },
+        {
+          "note": 71,
+          "beat": 62,
+          "length": 2,
+          "velocity": 0.85,
+          "lyric": "を",
+          "vowel": "o"
+        },
+        {
+          "note": 69,
+          "beat": 64,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "い",
+          "vowel": "i"
+        },
+        {
+          "note": 71,
+          "beat": 65,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "ま",
+          "vowel": "a"
+        },
+        {
+          "note": 72,
+          "beat": 66,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "あ",
+          "vowel": "a"
+        },
+        {
+          "note": 74,
+          "beat": 67,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "る",
+          "vowel": "u"
+        },
+        {
+          "note": 72,
+          "beat": 68,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "き",
+          "vowel": "i"
+        },
+        {
+          "note": 69,
+          "beat": 69,
+          "length": 1,
+          "velocity": 0.85,
+          "lyric": "だ",
+          "vowel": "a"
+        },
+        {
+          "note": 72,
+          "beat": 70,
+          "length": 2,
+          "velocity": 0.85,
+          "lyric": "す",
+          "vowel": "u"
+        }
+      ]
+    }
+  ]
+}

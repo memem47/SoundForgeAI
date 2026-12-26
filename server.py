@@ -7,6 +7,7 @@ import tempfile
 import threading
 import webbrowser
 import os
+import uuid
 
 ROOT = pathlib.Path(__file__).resolve().parent
 LOCAL = ROOT / "local"
@@ -52,9 +53,33 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         else:
             self.send_error(404)
 
+    def openutau_open(self):
+        try:
+            length = int(self.headers.get("Content-Length", "0"))
+            if not 1 <= length <= LIMIT:
+                raise ValueError("UST size invalid")
+            ust = self.rfile.read(length).decode("utf-8")
+            if not ust.startswith("[#VERSION]") or "[#TRACKEND]" not in ust:
+                raise ValueError("Invalid UST")
+            base = LOCAL / "openutau"
+            exe = next((p for p in base.rglob("OpenUtau.exe") if p.is_file() and p.resolve().is_relative_to(base.resolve())), None)
+            if exe is None:
+                raise ValueError("local/openutau に OpenUtau.exe がありません")
+            folder = LOCAL / "openutau_jobs"
+            folder.mkdir(exist_ok=True)
+            path = folder / (uuid.uuid4().hex + ".ust")
+            path.write_bytes(ust.encode("utf-8"))
+            subprocess.Popen([str(exe), str(path)], cwd=exe.parent)
+            self.json_response({"ok": True})
+        except (ValueError, OSError) as e:
+            self.json_response({"error": str(e)}, 400)
+
     def do_POST(self):
         if not self.allowed() or self.headers.get("Origin") not in ("http://127.0.0.1:8766", "http://localhost:8766"):
             self.send_error(403)
+            return
+        if self.path == "/api/openutau/open":
+            self.openutau_open()
             return
         if self.path != "/api/render":
             self.send_error(404)
