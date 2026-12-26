@@ -1,6 +1,6 @@
 import {instrument} from './instrument-engine.js';
 import {vocal} from './vocal-engine.js';
-import {mixLevels} from './project-manager.js';
+import {mixLevels,playbackKind} from './project-manager.js';
 export class AudioEngine{
  ctx=null;bus=null;comp=null;sources=[];gains=[];
  async ready(){this.ctx??=new AudioContext();await this.ctx.resume();}
@@ -10,7 +10,7 @@ export class AudioEngine{
   const start=c.currentTime+.08,beat=60/settings.bpm;
   this.gains=tracks.map(()=>{const g=c.createGain();g.gain.value=0;g.connect(this.bus);return g;});this.setMix(mix);
   tracks.forEach((track,i)=>{for(const n of track.notes){const f=440*2**((n.note+(track.instrument==='drums'?0:settings.pitch)-69)/12),t=start+n.beat*beat,d=n.length*beat*.95;
-   const kind=track.instrument==='vocal'&&mode==='instrument'?'piano':track.instrument;
+   const kind=playbackKind(track.instrument,mode);
    this.sources.push(...(kind==='vocal'?vocal(c,f,t,d,this.gains[i],n,settings):instrument(c,f,t,d,this.gains[i],kind,n)));
   }});return {start,beat};
  }
