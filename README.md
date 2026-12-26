@@ -1,5 +1,5 @@
 # SoundForgeAI
-AIと共同でゲーム用音楽を制作するブラウザアプリ。v0.4。
+AIと共同でゲーム用音楽を制作するブラウザアプリ。v0.5。
 
 ## 起動
 Windowsで start.bat を実行。http://127.0.0.1:8765/ 。Python 3.11、ブラウザのみ。Node.js不要。
@@ -17,3 +17,6 @@ Iron Horizonの別バージョンを追加。9小節目から英語歌詞を歌�
 
 ## インスト曲集
 通常戦闘、ボス、フィールド、村、イベントの5曲を追加。各24小節、A-B-A'構成。音源は既存の合成方式を維持し作曲・編曲を比較する。歌声開発は保留。詳細は docs/INSTRUMENTAL_COLLECTION.md。
+
+## SoundFont / OpenUtau
+start.batはPythonのローカルサーバーを起動する。外部ツールの配置は [セットアップ手順](docs/LOCAL_AUDIO_SETUP.md)。SoundFontでWAVを生成し、従来方式と比較する。MIDI/UST出力も追加。歌唱の自動レンダリング・ミックスは未実装。

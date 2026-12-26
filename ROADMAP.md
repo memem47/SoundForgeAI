@@ -3,11 +3,11 @@
 - v0.2 複数楽器と合奏、ミキサー、RPG試作曲（主要6項目をユーザー確認済み、置換再生は再確認待ち）
 - v0.3 ピアノロール選択・音符編集・歌詞入力・JSON保存（実装、実機確認待ち）
 - v0.4 オリジナルゲーム音楽の制作と評価（5曲追加、聴取評価待ち）
-- v0.5 SoundFont 等で楽器音質向上
+- v0.5 SoundFont/FluidSynthによるWAV生成・比較・GM音色設定（実装、Windows実機確認待ち）
 - v0.6 日本語音素と歌唱品質改善（保留）
 - v0.7 JSON/MIDI/WAV/OGG 出力
-- v0.8 OpenUtau/DiffSinger 等との連携（保留）
+- v0.8 OpenUtau/DiffSinger 等との連携（UST出力と環境準備を先行、歌声改善は保留）
 - v0.9 ゲーム連携・動的音楽
 - v1.0 音楽制作環境の完成
 
-評価: docs/EVALUATION_2026-12-26.md。次回はv0.5の楽器音質改善。歌声関連は保留し、楽曲制作を優先する。
+評価: docs/EVALUATION_2026-12-26.md。次回はSoundFontの実機評価と音色・編曲改善。OpenUtauの環境準備を並行。
