@@ -34,7 +34,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.wfile.write(body)
 
     def allowed(self):
-        return self.headers.get("Host") in ("127.0.0.1:8765", "localhost:8765")
+        return self.headers.get("Host") in ("127.0.0.1:8766", "localhost:8766")
 
     def do_GET(self):
         if not self.allowed():
@@ -53,7 +53,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             self.send_error(404)
 
     def do_POST(self):
-        if not self.allowed() or self.headers.get("Origin") not in ("http://127.0.0.1:8765", "http://localhost:8765"):
+        if not self.allowed() or self.headers.get("Origin") not in ("http://127.0.0.1:8766", "http://localhost:8766"):
             self.send_error(403)
             return
         if self.path != "/api/render":
@@ -102,9 +102,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 def main():
     for p in (FONT_DIR, TOOL_DIR, LOCAL / "openutau"):
         p.mkdir(parents=True, exist_ok=True)
-    with http.server.ThreadingHTTPServer(("127.0.0.1", 8765), Handler) as server:
-        print("SoundForgeAI: http://127.0.0.1:8765/")
-        webbrowser.open("http://127.0.0.1:8765/")
+    with http.server.ThreadingHTTPServer(("127.0.0.1", 8766), Handler) as server:
+        print("SoundForgeAI: http://127.0.0.1:8766/")
+        webbrowser.open("http://127.0.0.1:8766/")
         server.serve_forever()
 
 if __name__ == "__main__":
