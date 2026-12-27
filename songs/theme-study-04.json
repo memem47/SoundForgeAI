@@ -1,0 +1,2707 @@
+{
+  "title": "王国の夜明け",
+  "bpm": 120,
+  "tracks": [
+    {
+      "instrument": "piano",
+      "name": "主旋律",
+      "program": 56,
+      "volume": 0.82,
+      "notes": [
+        {
+          "note": 70,
+          "beat": 0,
+          "length": 1.41,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 1.5,
+          "length": 0.47,
+          "velocity": 0.73
+        },
+        {
+          "note": 82,
+          "beat": 2,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 81,
+          "beat": 3,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 82,
+          "beat": 4,
+          "length": 1.41,
+          "velocity": 0.73
+        },
+        {
+          "note": 81,
+          "beat": 5.5,
+          "length": 0.47,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 6,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 79,
+          "beat": 7,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 8,
+          "length": 1.41,
+          "velocity": 0.73
+        },
+        {
+          "note": 79,
+          "beat": 9.5,
+          "length": 0.47,
+          "velocity": 0.73
+        },
+        {
+          "note": 74,
+          "beat": 10,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 11,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 12,
+          "length": 1.41,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 13.5,
+          "length": 0.47,
+          "velocity": 0.73
+        },
+        {
+          "note": 70,
+          "beat": 14,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 15,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 79,
+          "beat": 16,
+          "length": 1.41,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 17.5,
+          "length": 0.47,
+          "velocity": 0.73
+        },
+        {
+          "note": 82,
+          "beat": 18,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 81,
+          "beat": 19,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 81,
+          "beat": 20,
+          "length": 1.41,
+          "velocity": 0.73
+        },
+        {
+          "note": 81,
+          "beat": 21.5,
+          "length": 0.47,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 22,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 79,
+          "beat": 23,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 75,
+          "beat": 24,
+          "length": 1.41,
+          "velocity": 0.73
+        },
+        {
+          "note": 79,
+          "beat": 25.5,
+          "length": 0.47,
+          "velocity": 0.73
+        },
+        {
+          "note": 74,
+          "beat": 26,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 27,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 28,
+          "length": 1.88,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 30,
+          "length": 1.88,
+          "velocity": 0.73
+        },
+        {
+          "note": 79,
+          "beat": 32,
+          "length": 1.41,
+          "velocity": 0.89
+        },
+        {
+          "note": 81,
+          "beat": 33.5,
+          "length": 0.47,
+          "velocity": 0.89
+        },
+        {
+          "note": 86,
+          "beat": 34,
+          "length": 0.94,
+          "velocity": 0.89
+        },
+        {
+          "note": 84,
+          "beat": 35,
+          "length": 0.94,
+          "velocity": 0.89
+        },
+        {
+          "note": 81,
+          "beat": 36,
+          "length": 1.41,
+          "velocity": 0.89
+        },
+        {
+          "note": 84,
+          "beat": 37.5,
+          "length": 0.47,
+          "velocity": 0.89
+        },
+        {
+          "note": 81,
+          "beat": 38,
+          "length": 0.94,
+          "velocity": 0.89
+        },
+        {
+          "note": 82,
+          "beat": 39,
+          "length": 0.94,
+          "velocity": 0.89
+        },
+        {
+          "note": 79,
+          "beat": 40,
+          "length": 1.41,
+          "velocity": 0.89
+        },
+        {
+          "note": 82,
+          "beat": 41.5,
+          "length": 0.47,
+          "velocity": 0.89
+        },
+        {
+          "note": 77,
+          "beat": 42,
+          "length": 0.94,
+          "velocity": 0.89
+        },
+        {
+          "note": 81,
+          "beat": 43,
+          "length": 0.94,
+          "velocity": 0.89
+        },
+        {
+          "note": 77,
+          "beat": 44,
+          "length": 1.41,
+          "velocity": 0.89
+        },
+        {
+          "note": 81,
+          "beat": 45.5,
+          "length": 0.47,
+          "velocity": 0.89
+        },
+        {
+          "note": 74,
+          "beat": 46,
+          "length": 0.94,
+          "velocity": 0.89
+        },
+        {
+          "note": 81,
+          "beat": 47,
+          "length": 0.94,
+          "velocity": 0.89
+        },
+        {
+          "note": 72,
+          "beat": 48,
+          "length": 1.41,
+          "velocity": 0.89
+        },
+        {
+          "note": 81,
+          "beat": 49.5,
+          "length": 0.47,
+          "velocity": 0.89
+        },
+        {
+          "note": 86,
+          "beat": 50,
+          "length": 0.94,
+          "velocity": 0.89
+        },
+        {
+          "note": 84,
+          "beat": 51,
+          "length": 0.94,
+          "velocity": 0.89
+        },
+        {
+          "note": 86,
+          "beat": 52,
+          "length": 1.41,
+          "velocity": 0.89
+        },
+        {
+          "note": 84,
+          "beat": 53.5,
+          "length": 0.47,
+          "velocity": 0.89
+        },
+        {
+          "note": 81,
+          "beat": 54,
+          "length": 0.94,
+          "velocity": 0.89
+        },
+        {
+          "note": 82,
+          "beat": 55,
+          "length": 0.94,
+          "velocity": 0.89
+        },
+        {
+          "note": 79,
+          "beat": 56,
+          "length": 1.41,
+          "velocity": 0.89
+        },
+        {
+          "note": 82,
+          "beat": 57.5,
+          "length": 0.47,
+          "velocity": 0.89
+        },
+        {
+          "note": 77,
+          "beat": 58,
+          "length": 0.94,
+          "velocity": 0.89
+        },
+        {
+          "note": 81,
+          "beat": 59,
+          "length": 0.94,
+          "velocity": 0.89
+        },
+        {
+          "note": 77,
+          "beat": 60,
+          "length": 1.88,
+          "velocity": 0.89
+        },
+        {
+          "note": 81,
+          "beat": 62,
+          "length": 1.88,
+          "velocity": 0.89
+        },
+        {
+          "note": 70,
+          "beat": 64,
+          "length": 1.41,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 65.5,
+          "length": 0.47,
+          "velocity": 0.73
+        },
+        {
+          "note": 82,
+          "beat": 66,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 81,
+          "beat": 67,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 82,
+          "beat": 68,
+          "length": 1.41,
+          "velocity": 0.73
+        },
+        {
+          "note": 81,
+          "beat": 69.5,
+          "length": 0.47,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 70,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 79,
+          "beat": 71,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 72,
+          "length": 1.41,
+          "velocity": 0.73
+        },
+        {
+          "note": 79,
+          "beat": 73.5,
+          "length": 0.47,
+          "velocity": 0.73
+        },
+        {
+          "note": 74,
+          "beat": 74,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 75,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 76,
+          "length": 1.41,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 77.5,
+          "length": 0.47,
+          "velocity": 0.73
+        },
+        {
+          "note": 70,
+          "beat": 78,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 79,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 79,
+          "beat": 80,
+          "length": 1.41,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 81.5,
+          "length": 0.47,
+          "velocity": 0.73
+        },
+        {
+          "note": 82,
+          "beat": 82,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 81,
+          "beat": 83,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 81,
+          "beat": 84,
+          "length": 1.41,
+          "velocity": 0.73
+        },
+        {
+          "note": 81,
+          "beat": 85.5,
+          "length": 0.47,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 86,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 79,
+          "beat": 87,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 75,
+          "beat": 88,
+          "length": 1.41,
+          "velocity": 0.73
+        },
+        {
+          "note": 79,
+          "beat": 89.5,
+          "length": 0.47,
+          "velocity": 0.73
+        },
+        {
+          "note": 74,
+          "beat": 90,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 77,
+          "beat": 91,
+          "length": 0.94,
+          "velocity": 0.73
+        },
+        {
+          "note": 70,
+          "beat": 92,
+          "length": 3.76,
+          "velocity": 0.73
+        }
+      ]
+    },
+    {
+      "instrument": "piano",
+      "name": "伴奏",
+      "program": 48,
+      "volume": 0.52,
+      "notes": [
+        {
+          "note": 58,
+          "beat": 0,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 62,
+          "beat": 0,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 65,
+          "beat": 0,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 58,
+          "beat": 2,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 62,
+          "beat": 2,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 65,
+          "beat": 2,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 63,
+          "beat": 4,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 67,
+          "beat": 4,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 70,
+          "beat": 4,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 63,
+          "beat": 6,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 67,
+          "beat": 6,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 70,
+          "beat": 6,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 58,
+          "beat": 8,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 62,
+          "beat": 8,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 65,
+          "beat": 8,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 58,
+          "beat": 10,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 62,
+          "beat": 10,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 65,
+          "beat": 10,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 65,
+          "beat": 12,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 69,
+          "beat": 12,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 72,
+          "beat": 12,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 65,
+          "beat": 14,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 69,
+          "beat": 14,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 72,
+          "beat": 14,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 67,
+          "beat": 16,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 70,
+          "beat": 16,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 74,
+          "beat": 16,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 67,
+          "beat": 18,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 70,
+          "beat": 18,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 74,
+          "beat": 18,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 62,
+          "beat": 20,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 65,
+          "beat": 20,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 69,
+          "beat": 20,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 62,
+          "beat": 22,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 65,
+          "beat": 22,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 69,
+          "beat": 22,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 63,
+          "beat": 24,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 67,
+          "beat": 24,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 70,
+          "beat": 24,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 63,
+          "beat": 26,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 67,
+          "beat": 26,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 70,
+          "beat": 26,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 65,
+          "beat": 28,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 69,
+          "beat": 28,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 72,
+          "beat": 28,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 65,
+          "beat": 30,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 69,
+          "beat": 30,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 72,
+          "beat": 30,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 67,
+          "beat": 32,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 70,
+          "beat": 32,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 74,
+          "beat": 32,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 67,
+          "beat": 34,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 70,
+          "beat": 34,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 74,
+          "beat": 34,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 62,
+          "beat": 36,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 65,
+          "beat": 36,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 69,
+          "beat": 36,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 62,
+          "beat": 38,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 65,
+          "beat": 38,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 69,
+          "beat": 38,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 63,
+          "beat": 40,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 67,
+          "beat": 40,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 70,
+          "beat": 40,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 63,
+          "beat": 42,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 67,
+          "beat": 42,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 70,
+          "beat": 42,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 65,
+          "beat": 44,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 69,
+          "beat": 44,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 72,
+          "beat": 44,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 65,
+          "beat": 46,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 69,
+          "beat": 46,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 72,
+          "beat": 46,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 60,
+          "beat": 48,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 63,
+          "beat": 48,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 67,
+          "beat": 48,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 60,
+          "beat": 50,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 63,
+          "beat": 50,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 67,
+          "beat": 50,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 67,
+          "beat": 52,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 70,
+          "beat": 52,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 74,
+          "beat": 52,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 67,
+          "beat": 54,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 70,
+          "beat": 54,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 74,
+          "beat": 54,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 63,
+          "beat": 56,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 67,
+          "beat": 56,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 70,
+          "beat": 56,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 63,
+          "beat": 58,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 67,
+          "beat": 58,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 70,
+          "beat": 58,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 65,
+          "beat": 60,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 69,
+          "beat": 60,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 72,
+          "beat": 60,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 65,
+          "beat": 62,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 69,
+          "beat": 62,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 72,
+          "beat": 62,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 58,
+          "beat": 64,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 62,
+          "beat": 64,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 65,
+          "beat": 64,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 58,
+          "beat": 66,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 62,
+          "beat": 66,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 65,
+          "beat": 66,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 63,
+          "beat": 68,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 67,
+          "beat": 68,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 70,
+          "beat": 68,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 63,
+          "beat": 70,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 67,
+          "beat": 70,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 70,
+          "beat": 70,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 58,
+          "beat": 72,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 62,
+          "beat": 72,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 65,
+          "beat": 72,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 58,
+          "beat": 74,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 62,
+          "beat": 74,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 65,
+          "beat": 74,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 65,
+          "beat": 76,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 69,
+          "beat": 76,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 72,
+          "beat": 76,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 65,
+          "beat": 78,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 69,
+          "beat": 78,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 72,
+          "beat": 78,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 67,
+          "beat": 80,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 70,
+          "beat": 80,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 74,
+          "beat": 80,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 67,
+          "beat": 82,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 70,
+          "beat": 82,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 74,
+          "beat": 82,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 62,
+          "beat": 84,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 65,
+          "beat": 84,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 69,
+          "beat": 84,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 62,
+          "beat": 86,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 65,
+          "beat": 86,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 69,
+          "beat": 86,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 63,
+          "beat": 88,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 67,
+          "beat": 88,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 70,
+          "beat": 88,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 63,
+          "beat": 90,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 67,
+          "beat": 90,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 70,
+          "beat": 90,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 58,
+          "beat": 92,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 62,
+          "beat": 92,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 65,
+          "beat": 92,
+          "length": 1.9,
+          "velocity": 0.62
+        },
+        {
+          "note": 58,
+          "beat": 94,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 62,
+          "beat": 94,
+          "length": 1.9,
+          "velocity": 0.54
+        },
+        {
+          "note": 65,
+          "beat": 94,
+          "length": 1.9,
+          "velocity": 0.54
+        }
+      ]
+    },
+    {
+      "instrument": "bass",
+      "name": "低音",
+      "program": 42,
+      "volume": 0.48,
+      "notes": [
+        {
+          "note": 46,
+          "beat": 0,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 53,
+          "beat": 2,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 51,
+          "beat": 4,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 58,
+          "beat": 6,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 46,
+          "beat": 8,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 53,
+          "beat": 10,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 53,
+          "beat": 12,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 60,
+          "beat": 14,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 55,
+          "beat": 16,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 62,
+          "beat": 18,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 50,
+          "beat": 20,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 57,
+          "beat": 22,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 51,
+          "beat": 24,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 58,
+          "beat": 26,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 53,
+          "beat": 28,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 60,
+          "beat": 30,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 55,
+          "beat": 32,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 62,
+          "beat": 34,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 50,
+          "beat": 36,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 57,
+          "beat": 38,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 51,
+          "beat": 40,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 58,
+          "beat": 42,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 53,
+          "beat": 44,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 60,
+          "beat": 46,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 48,
+          "beat": 48,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 55,
+          "beat": 50,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 55,
+          "beat": 52,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 62,
+          "beat": 54,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 51,
+          "beat": 56,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 58,
+          "beat": 58,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 53,
+          "beat": 60,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 60,
+          "beat": 62,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 46,
+          "beat": 64,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 53,
+          "beat": 66,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 51,
+          "beat": 68,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 58,
+          "beat": 70,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 46,
+          "beat": 72,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 53,
+          "beat": 74,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 53,
+          "beat": 76,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 60,
+          "beat": 78,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 55,
+          "beat": 80,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 62,
+          "beat": 82,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 50,
+          "beat": 84,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 57,
+          "beat": 86,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 51,
+          "beat": 88,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 58,
+          "beat": 90,
+          "length": 1.84,
+          "velocity": 0.53
+        },
+        {
+          "note": 46,
+          "beat": 92,
+          "length": 1.88,
+          "velocity": 0.68
+        },
+        {
+          "note": 53,
+          "beat": 94,
+          "length": 1.84,
+          "velocity": 0.53
+        }
+      ]
+    },
+    {
+      "instrument": "strings",
+      "name": "背景・対旋律",
+      "program": 60,
+      "volume": 0.38,
+      "notes": [
+        {
+          "note": 86,
+          "beat": 34,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 81,
+          "beat": 38,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 82,
+          "beat": 42,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 84,
+          "beat": 46,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 79,
+          "beat": 50,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 86,
+          "beat": 54,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 82,
+          "beat": 58,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 84,
+          "beat": 62,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 77,
+          "beat": 66,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 82,
+          "beat": 70,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 77,
+          "beat": 74,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 84,
+          "beat": 78,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 86,
+          "beat": 82,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 81,
+          "beat": 86,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 82,
+          "beat": 90,
+          "length": 1.8,
+          "velocity": 0.55
+        },
+        {
+          "note": 77,
+          "beat": 94,
+          "length": 1.8,
+          "velocity": 0.55
+        }
+      ]
+    },
+    {
+      "instrument": "drums",
+      "name": "打楽器",
+      "volume": 0.35,
+      "notes": [
+        {
+          "note": 42,
+          "beat": 0,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 0,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 1,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 2,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 2,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 3,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 4,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 4,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 5,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 6,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 6,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 7,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 8,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 8,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 9,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 10,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 10,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 11,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 12,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 12,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 13,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 14,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 14,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 15,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 16,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 16,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 17,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 18,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 18,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 19,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 20,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 20,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 21,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 22,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 22,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 23,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 24,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 24,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 25,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 26,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 26,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 27,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 28,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 28,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 29,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 30,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 30,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 31,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 32,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 32,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 33,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 34,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 34,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 35,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 36,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 36,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 37,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 38,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 38,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 39,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 40,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 40,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 41,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 42,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 42,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 43,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 44,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 44,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 45,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 46,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 46,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 47,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 48,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 48,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 49,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 50,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 50,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 51,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 52,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 52,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 53,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 54,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 54,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 55,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 56,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 56,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 57,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 58,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 58,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 59,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 60,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 60,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 61,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 62,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 62,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 63,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 64,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 64,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 65,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 66,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 66,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 67,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 68,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 68,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 69,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 70,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 70,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 71,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 72,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 72,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 73,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 74,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 74,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 75,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 76,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 76,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 77,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 78,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 78,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 79,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 80,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 80,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 81,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 82,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 82,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 83,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 84,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 84,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 85,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 86,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 86,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 87,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 88,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 88,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 89,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 90,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 90,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 91,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 92,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 36,
+          "beat": 92,
+          "length": 0.2,
+          "velocity": 0.8
+        },
+        {
+          "note": 42,
+          "beat": 93,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 42,
+          "beat": 94,
+          "length": 0.12,
+          "velocity": 0.35
+        },
+        {
+          "note": 38,
+          "beat": 94,
+          "length": 0.2,
+          "velocity": 0.65
+        },
+        {
+          "note": 42,
+          "beat": 95,
+          "length": 0.12,
+          "velocity": 0.35
+        }
+      ]
+    }
+  ],
+  "exploration": {
+    "purpose": "main-theme",
+    "preset": "メインテーマ",
+    "method": "theme-study-v1",
+    "batchSeed": 271227,
+    "index": 4,
+    "style": "march",
+    "parameters": {
+      "meter": 4,
+      "mode": "major",
+      "lead": 56,
+      "acc": 48,
+      "pad": 60,
+      "bars": 24
+    }
+  }
+}
