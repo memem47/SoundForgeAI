@@ -1,3 +1,4 @@
+import {initial,generateBatch} from './music-explorer.js';
 import {makeMidi,makeUst} from './midi.js';
 import {loadSong,validateSong} from './project-manager.js';
 import {AudioEngine} from './audio-engine.js';
@@ -74,4 +75,18 @@ async function openProject(withBacking){
 $('ouOpen').onclick=()=>openProject(false);
 $('ouTogether').onclick=()=>openProject(true);
 fetch('/api/openutau/status').then(r=>r.json()).then(s=>{$('ouStatus').textContent=s.template?'歌手テンプレート検出済み':'local/openutau_template.ustx を配置してください';}).catch(()=>{});
+const labels={melody:'旋律の複雑さ',harmony:'和声の複雑さ',melancholy:'哀愁',fantasy:'幻想性',speed:'疾走感',folk:'民族音楽度',rhythm:'リズムの複雑さ',development:'展開の豊かさ'};
+const fields={};let candidates=[],candidateIndex=-1,ratings={};
+try{ratings=JSON.parse(localStorage.getItem('soundforge-explore-ratings')||'{}')||{};}catch{}
+for(const [k,label] of Object.entries(labels)){const l=document.createElement('label');l.textContent=label;const n=document.createElement('input');n.type='number';n.min=0;n.max=100;n.value=initial[k]??50;const c=document.createElement('input');c.type='checkbox';c.checked=initial[k]===null;n.disabled=c.checked;c.onchange=()=>n.disabled=c.checked;const a=document.createElement('span');a.textContent=' ランダム';l.append(n,c,a);$('exploreParams').append(l);fields[k]={n,c};}
+for(const id of ['scoreMelody','scoreHarmony','scoreTaste'])$(id).replaceChildren(new Option('未評価',''),...[1,2,3,4,5].map(n=>new Option(n,n)));
+function candidateKey(s){return JSON.stringify(s.exploration);}
+function chooseCandidate(i){if(!candidates.length)return;request++;candidateIndex=(i+candidates.length)%candidates.length;const s=candidates[candidateIndex];$('exploreSong').value=candidateIndex;setSong(JSON.parse(JSON.stringify(s)));$('exploreInfo').textContent=s.bpm+' BPM / '+Object.entries(s.exploration.parameters).map(([k,v])=>labels[k]+': '+v).join(' / ');const a=ratings[candidateKey(s)]||{};$('scoreMelody').value=a.melody??'';$('scoreHarmony').value=a.harmony??'';$('scoreTaste').value=a.taste??'';$('exploreMemo').value=a.memo??'';$('exploreStatus').textContent=(candidateIndex+1)+' / '+candidates.length;}
+$('exploreGenerate').onclick=()=>{try{const cfg={...initial,count:+$('exploreCount').value};for(const [k,{n,c}] of Object.entries(fields))cfg[k]=c.checked?null:Number(n.value);const seed=+$('exploreSeed').value;if(!Number.isInteger(seed)||seed<0||seed>4294967295)throw Error('シードが不正');candidates=generateBatch(cfg,seed).map(validateSong);$('exploreSong').replaceChildren(...candidates.map((s,i)=>new Option(s.title,i)));chooseCandidate(0);}catch(e){$('exploreStatus').textContent=e.message;}};
+$('exploreSong').onchange=()=>chooseCandidate(+$('exploreSong').value);
+$('explorePrev').onclick=()=>chooseCandidate(candidateIndex-1);$('exploreNext').onclick=()=>chooseCandidate(candidateIndex+1);
+$('exploreListen').onclick=()=>{if(candidateIndex<0||song?.exploration?.seed!==candidates[candidateIndex].exploration.seed){$('exploreStatus').textContent='候補を選択してください';return;}if($('sfRender').disabled){$('exploreStatus').textContent='SoundFontの準備・生成状況を確認してください';return;}renderSoundFont(false);};
+$('exploreRate').onclick=()=>{if(candidateIndex<0||song?.exploration?.seed!==candidates[candidateIndex].exploration.seed){$('exploreStatus').textContent='候補を選択してください';return;}const s=candidates[candidateIndex];ratings[candidateKey(s)]={title:s.title,exploration:s.exploration,melody:+$('scoreMelody').value||null,harmony:+$('scoreHarmony').value||null,taste:+$('scoreTaste').value||null,memo:$('exploreMemo').value};try{localStorage.setItem('soundforge-explore-ratings',JSON.stringify(ratings));$('exploreStatus').textContent='評価保存済み';}catch(e){$('exploreStatus').textContent='ブラウザ保存失敗：評価JSONを出力してください';}};
+$('exploreReport').onclick=()=>download(JSON.stringify({candidates:candidates.map(s=>({title:s.title,bpm:s.bpm,exploration:s.exploration,evaluation:ratings[candidateKey(s)]??null}))},null,2),'music-explorer-report.json','application/json');
 refreshFonts();preset();
+

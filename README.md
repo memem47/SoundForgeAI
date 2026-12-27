@@ -1,5 +1,5 @@
 # SoundForgeAI
-AIと共同でゲーム用音楽を制作するブラウザアプリ。v0.5.2。
+AIと共同でゲーム用音楽を制作するブラウザアプリ。v0.5.3。
 
 ## 起動
 Windowsで start.bat を実行。http://127.0.0.1:8766/ 。Python 3.11、ブラウザのみ。Node.js不要。
@@ -26,3 +26,6 @@ start.batはPythonのローカルサーバーを起動する。外部ツール�
 
 ## 伴奏付きOpenUtau連携
 歌手設定済みの単一トラックUSTX 0.10を local/openutau_template.ustx に保存。曲・歌声トラック・SoundFontを選び「歌声＋伴奏でOpenUtauを開く」。自動生成したプロジェクトとWAVは local/openutau_jobs/ 以下に保持。元のテンプレートは変更しない。歌唱の自動書き出しは未実装。Windows実機確認待ち。
+
+## Music Explorer
+幻想叙情曲の探索モード。固定値・ランダム、曲数、シードを指定し、候補を生成する。候補を選びSoundFontで試聴し、旋律・編曲・好みを評価する。評価はブラウザのlocalStorageに保存しJSON出力可能。初回10曲の既定設定はdocs/MUSIC_EXPLORER.md。候補は再現可能なルールベース試作であり、数値は音楽特性の実測値ではない。既存曲も保持。
