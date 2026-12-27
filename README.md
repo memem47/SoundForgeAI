@@ -1,5 +1,5 @@
 # SoundForgeAI
-AIと共同でゲーム用音楽を制作するブラウザアプリ。v0.5.1。
+AIと共同でゲーム用音楽を制作するブラウザアプリ。v0.5.2。
 
 ## 起動
 Windowsで start.bat を実行。http://127.0.0.1:8766/ 。Python 3.11、ブラウザのみ。Node.js不要。
@@ -23,3 +23,6 @@ start.batはPythonのローカルサーバーを起動する。外部ツール�
 
 ## 日本語歌唱連携
 「明日への翼」を追加。UST保存時のカタカナをひらがなへ変換。OpenUtauで開くボタンはローカルにUSTを保存し起動引数に渡す（Windows実機未確認、既に起動中なら閉じて試す）。歌声なし伴奏生成も追加。公式のヘッドレスWAV生成APIは確認できていないため、歌手選択とWAV書き出しは手動。
+
+## 伴奏付きOpenUtau連携
+歌手設定済みの単一トラックUSTX 0.10を local/openutau_template.ustx に保存。曲・歌声トラック・SoundFontを選び「歌声＋伴奏でOpenUtauを開く」。自動生成したプロジェクトとWAVは local/openutau_jobs/ 以下に保持。元のテンプレートは変更しない。歌唱の自動書き出しは未実装。Windows実機確認待ち。

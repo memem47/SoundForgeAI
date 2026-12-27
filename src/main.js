@@ -53,5 +53,25 @@ async function renderSoundFont(excludeVocals=false){if(!song)return;seq.stop();r
 $('sfRender').onclick=()=>renderSoundFont(false);
 $('backingRender').onclick=()=>renderSoundFont(true);
 $('sfAudio').onplay=()=>seq.stop();$('loop').onchange=()=>$('sfAudio').loop=$('loop').checked;
-$('ouOpen').onclick=async()=>{if(!song)return;const b=$('ouOpen');b.disabled=true;try{const ust=makeUst(song,trackIndex(),+$('tempo').value,+$('pitch').value,$('ustLanguage').value);const res=await fetch('/api/openutau/open',{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:ust});const data=await res.json();if(!res.ok)throw Error(data.error);$('ouStatus').textContent='OpenUtau起動を要求しました。歌手を確認して再生してください。';}catch(e){$('ouStatus').textContent=e.message;}finally{b.disabled=false;}};
+async function openProject(withBacking){
+ if(!song)return;
+ $('ouOpen').disabled=$('ouTogether').disabled=true;
+ $('ouStatus').textContent=withBacking?'伴奏と歌唱プロジェクトを生成中':'歌唱プロジェクトを生成中';
+ try{
+ const ust=makeUst(song,trackIndex(),+$('tempo').value,+$('pitch').value,$('ustLanguage').value);
+ const body={ust,title:song.title};
+ if(withBacking){
+  const m=makeMidi(song,mix,{...settings(),excludeVocals:true});
+  body.midi=btoa(Array.from(m,b=>String.fromCharCode(b)).join(''));
+  body.font=$('sfFont').value;
+ }
+ seq.stop();$('sfAudio').pause();
+ const res=await fetch('/api/openutau/project',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+ const data=await res.json();if(!res.ok)throw Error(data.error);
+ $('ouStatus').textContent='OpenUtau起動を要求しました。先頭から再生してください。';
+ }catch(e){$('ouStatus').textContent=e.message;}finally{$('ouOpen').disabled=$('ouTogether').disabled=false;}
+}
+$('ouOpen').onclick=()=>openProject(false);
+$('ouTogether').onclick=()=>openProject(true);
+fetch('/api/openutau/status').then(r=>r.json()).then(s=>{$('ouStatus').textContent=s.template?'歌手テンプレート検出済み':'local/openutau_template.ustx を配置してください';}).catch(()=>{});
 refreshFonts();preset();

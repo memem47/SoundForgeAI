@@ -8,6 +8,9 @@ import threading
 import webbrowser
 import os
 import uuid
+import base64
+import binascii
+from openutau_bridge import project_text
 
 ROOT = pathlib.Path(__file__).resolve().parent
 LOCAL = ROOT / "local"
@@ -41,7 +44,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         if not self.allowed():
             self.send_error(403)
             return
-        if self.path == "/api/audio-status":
+        if self.path == "/api/openutau/status":
+            self.json_response({"template": (LOCAL / "openutau_template.ustx").is_file()})
+        elif self.path == "/api/audio-status":
             self.json_response({"fluidsynth": bool(executable()), "fonts": fonts()})
         elif self.path.split("?")[0] in ("/", "/index.html") or self.path.split("?")[0].startswith(("/src/", "/css/", "/songs/")):
             # Prevent local tool/model files and arbitrary paths from being served.
@@ -74,9 +79,65 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         except (ValueError, OSError) as e:
             self.json_response({"error": str(e)}, 400)
 
+    def openutau_project(self):
+        if not RENDER_LOCK.acquire(blocking=False):
+            self.json_response({"error": "別の音源生成が実行中です"}, 409)
+            return
+        try:
+            length = int(self.headers.get("Content-Length", "0"))
+            if not 1 <= length <= LIMIT:
+                raise ValueError("Project size invalid")
+            data = json.loads(self.rfile.read(length))
+            ust = data["ust"]
+            if not isinstance(ust, str) or not ust.startswith("[#VERSION]"):
+                raise ValueError("Invalid UST")
+            template = LOCAL / "openutau_template.ustx"
+            if not template.is_file():
+                raise ValueError("local/openutau_template.ustx を保存してください")
+            base = LOCAL / "openutau"
+            exe = next((p for p in base.rglob("OpenUtau.exe") if p.is_file() and p.resolve().is_relative_to(base.resolve())), None)
+            if exe is None:
+                raise ValueError("OpenUtau.exe がありません")
+            folder = LOCAL / "openutau_jobs" / uuid.uuid4().hex
+            folder.mkdir(parents=True)
+            wav = None
+            title = str(data.get("title", "SoundForgeAI"))[:200]
+            text = template.read_text(encoding="utf-8-sig")
+            # Validate before starting the renderer.
+            project_text(text, ust, title)
+            if data.get("midi"):
+                font = data.get("font")
+                if font not in fonts():
+                    raise ValueError("SoundFontを選択してください")
+                fluid = executable()
+                if fluid is None:
+                    raise ValueError("FluidSynthがありません")
+                midi = base64.b64decode(data["midi"], validate=True)
+                if not midi.startswith(b"MThd"):
+                    raise ValueError("Invalid MIDI")
+                inp = folder / "backing.mid"
+                wav = folder / "backing.wav"
+                inp.write_bytes(midi)
+                proc = subprocess.run([str(fluid), "-ni", "-F", str(wav), "-T", "wav", "-r", "44100", "-g", "0.6", str(FONT_DIR / font), str(inp)], cwd=fluid.parent, capture_output=True, timeout=120)
+                if proc.returncode or not wav.exists():
+                    raise ValueError("FluidSynth failed: " + proc.stderr.decode(errors="replace")[-800:])
+                if wav.stat().st_size > 160_000_000:
+                    raise ValueError("Rendered WAV too large")
+            path = folder / "song.ustx"
+            path.write_text(project_text(text, ust, title, wav), encoding="utf-8-sig")
+            subprocess.Popen([str(exe), str(path)], cwd=exe.parent)
+            self.json_response({"ok": True, "job": folder.name})
+        except (ValueError, OSError, KeyError, TypeError, binascii.Error, subprocess.TimeoutExpired) as e:
+            self.json_response({"error": str(e)}, 400)
+        finally:
+            RENDER_LOCK.release()
+
     def do_POST(self):
         if not self.allowed() or self.headers.get("Origin") not in ("http://127.0.0.1:8766", "http://localhost:8766"):
             self.send_error(403)
+            return
+        if self.path == "/api/openutau/project":
+            self.openutau_project()
             return
         if self.path == "/api/openutau/open":
             self.openutau_open()
