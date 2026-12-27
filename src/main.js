@@ -71,7 +71,7 @@ $('ouOpen').onclick=()=>openProject(false);
 $('ouTogether').onclick=()=>openProject(true);
 fetch('/api/openutau/status').then(r=>r.json()).then(s=>{$('ouStatus').textContent=s.template?'歌手テンプレート検出済み':'local/openutau_template.ustx を配置してください';}).catch(()=>{});
 
-let candidates=[],candidateIndex=-1,ratings={},blobs=[],batchFont='',busy=false,cancel=false,taste=null,dirty=false,shortlist=false;
+let study='direct';let candidates=[],candidateIndex=-1,ratings={},blobs=[],batchFont='',busy=false,cancel=false,taste=null,dirty=false,shortlist=false;
 try{ratings=JSON.parse(localStorage.getItem('soundforge-explore-ratings')||'{}')||{};}catch{}
 const key=s=>JSON.stringify(s.exploration);
 function rating(s){const a=ratings[key(s)];return a&&(!a.font||a.font===batchFont)?a:{};}
@@ -95,11 +95,11 @@ function chooseCandidate(i,play=false){
  counts();updateButtons();
 }
 function playCurrent(){const a=$('sfAudio');a.currentTime=0;a.play().catch(()=>{$('playHint').textContent='自動再生できない場合はプレイヤーの▶を押してください。';});}
-function lock(value){busy=value;for(const id of ['exploreGenerate','sfRefresh','sfFont','sfRender','backingRender','ouOpen','ouTogether','explorePrev','exploreNext','exploreSong','exploreListen','exploreReport','reviewShortlist'])$(id).disabled=value;$('exploreCancel').disabled=!value;$('ratingFields').disabled=true;$('exploreGenerate').disabled=value||!fontReady;}
+function lock(value){busy=value;for(const id of ['exploreGenerate','studySet','sfRefresh','sfFont','sfRender','backingRender','ouOpen','ouTogether','explorePrev','exploreNext','exploreSong','exploreListen','exploreReport','reviewShortlist'])$(id).disabled=value;$('exploreCancel').disabled=!value;$('ratingFields').disabled=true;$('exploreGenerate').disabled=value||!fontReady;}
 $('exploreGenerate').onclick=async()=>{
  if(busy||!confirmDiscard())return;
  try{
- const next=await Promise.all(Array.from({length:10},(_,i)=>loadSong('./songs/theme-study-'+String(i+1).padStart(2,'0')+'.json')));batchFont=$('sfFont').value;if(!batchFont)throw Error('音源を選択してください');
+ study=$('studySet').value;const next=study==='direct'?[await loadSong('./songs/beyond-the-dawn.json')]:await Promise.all(Array.from({length:10},(_,i)=>loadSong('./songs/theme-study-'+String(i+1).padStart(2,'0')+'.json')));batchFont=$('sfFont').value;if(!batchFont)throw Error('音源を選択してください');
  dirty=false;shortlist=false;$('reviewShortlist').textContent='採用候補だけ再試聴';resetRendered();candidates=next;blobs=[];candidateIndex=-1;cancel=false;lock(true);
  $('exploreSong').replaceChildren(...candidates.map((s,i)=>new Option(s.title,i)));$('exploreProgress').max=candidates.length;$('exploreProgress').value=0;
  for(let i=0;i<candidates.length&&!cancel;i++){
@@ -125,6 +125,6 @@ $('exploreRate').onclick=()=>{
  for(let j=1;j<=candidates.length;j++){const i=(candidateIndex+j)%candidates.length;if(blobs[i]&&!rating(candidates[i]).taste){chooseCandidate(i,true);return;}}
  $('playHint').textContent='生成済みの曲の評価完了。未生成曲は探索を再開始してください。';
 };
-$('exploreReport').onclick=()=>download(JSON.stringify({purpose:'main-theme',round:1,font:batchFont,candidates:candidates.map(s=>({title:s.title,bpm:s.bpm,exploration:s.exploration,evaluation:rating(s).taste?rating(s):null,song:s}))},null,2),'music-explorer-report.json','application/json');
+$('exploreReport').onclick=()=>download(JSON.stringify({purpose:'main-theme',round:study==='direct'?'direct-score-1':1,font:batchFont,candidates:candidates.map(s=>({title:s.title,bpm:s.bpm,exploration:s.exploration,evaluation:rating(s).taste?rating(s):null,song:s}))},null,2),'music-explorer-report.json','application/json');
 $('studio').addEventListener('toggle',()=>{if($('studio').open){$('sfAudio').pause();$('ratingFields').disabled=true;$('exploreListen').disabled=true;}});
 refreshFonts();preset();
